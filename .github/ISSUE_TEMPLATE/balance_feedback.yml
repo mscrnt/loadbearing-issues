@@ -1,0 +1,74 @@
+name: Balance feedback
+description: A map felt unfair, an upgrade felt mandatory, a currency felt useless, the difficulty curve broke. Not a bug — gameplay feel.
+title: "[balance] "
+labels: ["balance", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Real-player balance feedback is the single most useful thing during
+        Early Access. The opt-in telemetry on the [privacy page](https://loadbearing.games/privacy)
+        gives me aggregates, but a written "I quit map 7 because…" is worth ten
+        thousand data points. Be specific — what felt bad, what you tried, what
+        you'd change. Strong opinions welcome.
+
+  - type: input
+    id: build
+    attributes:
+      label: Game build
+      placeholder: "0.1.0 · b1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: What area is this about?
+      options:
+        - A specific map
+        - Currency economy (Specs / Permits / PE Stamps)
+        - Apprentices / generators
+        - Upgrade tree / skill path
+        - Prestige loop ("Submit for Peer Review")
+        - Early game pacing (first hour)
+        - Mid game pacing
+        - Late game pacing
+        - Other (describe below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-felt-bad
+    attributes:
+      label: What felt bad
+      placeholder: "Map 7 took me 14 attempts. Every attempt felt the same — I had no way to spend the Permits I'd built up because the upgrades I needed were locked behind a Stamps wall I couldn't reach without finishing the map first."
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-tried
+    attributes:
+      label: What you tried
+      placeholder: "Re-rolled my apprentice loadout three times, tried saving Stamps instead of spending them, tried prestiging early."
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-youd-change
+    attributes:
+      label: What you'd change (optional)
+      description: Not your job to design the fix — but if you have an idea, I want to hear it.
+
+  - type: input
+    id: time-played
+    attributes:
+      label: How long you'd been playing when you hit this
+      placeholder: "~6 hours total, third prestige"
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I searched existing balance issues for the same area before filing.
+          required: true

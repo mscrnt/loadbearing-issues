@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Steam Community Hub
+    url: https://steamcommunity.com/app/4883800/discussions/
+    about: General discussion, "is anyone else seeing this?", build chatter. Best when you're not sure whether something is a bug yet.
+  - name: Private email (refunds, sensitive reports)
+    url: https://loadbearing.games/support
+    about: For anything you don't want public — refund coordination, sensitive bug reports. Email goes to hello@loadbearing.games.
+  - name: Privacy policy
+    url: https://loadbearing.games/privacy
+    about: What the game collects (only if you opt in), what it never collects, and how to opt out.

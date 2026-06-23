@@ -1,0 +1,100 @@
+name: Bug report
+description: Something is broken, crashing, or behaving incorrectly.
+title: "[bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. The fields below are the same ones I'd email you
+        for if you sent a short report, so filling them out saves us both a
+        round-trip. **Please search existing issues first** — if your bug is
+        already filed, add a 👍 reaction and a comment instead of opening a duplicate.
+
+  - type: input
+    id: build
+    attributes:
+      label: Game build
+      description: Shown in the bottom-right of the main menu (e.g. `0.1.0 · b1`).
+      placeholder: "0.1.0 · b1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS 14 (Sonoma)
+        - macOS 13 (Ventura)
+        - Steam Deck (SteamOS)
+        - Linux (other)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: One or two sentences in plain language.
+      placeholder: "I clicked the third permit upgrade on map 5 and the game froze for ~10 seconds, then crashed to desktop."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+      placeholder: "The permit upgrade should have applied and the map should have continued."
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Numbered list. If it only happens sometimes, say "intermittent" and describe the conditions you've noticed.
+      placeholder: |
+        1. Open the game
+        2. Start a new run, select map 5
+        3. Buy two permit upgrades
+        4. Click the third permit upgrade
+        5. Game freezes, then crashes
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Attach `godot.log` from the game's log folder.
+        - **Windows:** `%APPDATA%\Load Bearing\logs\`
+        - **macOS:** `~/Library/Application Support/Load Bearing/logs/`
+        - **Linux / Steam Deck:** `~/.local/share/Load Bearing/logs/`
+
+        Drag the file into this text box to attach it. The log contains gameplay events and errors — no personal data, no IP, no account info, nothing typed in-game.
+      placeholder: "(drag log file here, or paste relevant lines)"
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or short clip
+      description: Optional, but helps a lot for visual bugs. Drag into this text box to upload.
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I searched existing issues and this isn't a duplicate.
+          required: true
+        - label: I'm on the latest build available on Steam (or noted my build above if I can't update).
+          required: true
